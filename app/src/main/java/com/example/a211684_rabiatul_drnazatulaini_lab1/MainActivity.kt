@@ -1,5 +1,6 @@
-package com.example.a211684_nazatulaini_lab1
+package com.example.a211684_rabiatul_drnazatulaini_lab1
 
+import com.example.a211684_rabiatul_drnazatulaini_lab1.ui.theme.A211684_Rabiatul_DrNazatulAini_Lab1Theme
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -35,14 +36,13 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.style.TextAlign
-import com.example.a211684_nazatulaini_lab1.ui.theme.A211684_Nur_Rabiatul_Nabila_NazatulAini_Lab1Theme
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge() //make UI go full screen
         setContent {
-            A211684_Nur_Rabiatul_Nabila_NazatulAini_Lab1Theme {
+            A211684_Rabiatul_DrNazatulAini_Lab1Theme {
                 Surface(
                     modifier = Modifier.fillMaxSize(),
                     color = MaterialTheme.colorScheme.background
@@ -256,7 +256,7 @@ fun BottomItem(label: String, iconRes: Int, modifier: Modifier = Modifier) {
 @Preview(showBackground = true)
 @Composable
 fun GGPreview() {
-    A211684_Nur_Rabiatul_Nabila_NazatulAini_Lab1Theme {
+    A211684_Rabiatul_DrNazatulAini_Lab1Theme {
         ElecTraxHomepage()
     }
 }

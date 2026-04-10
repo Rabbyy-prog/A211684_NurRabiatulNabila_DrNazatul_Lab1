@@ -1,4 +1,4 @@
-package com.example.a211684_nazatulaini_lab1
+package com.example.a211684_rabiatul_drnazatulaini_lab1
 
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4
